@@ -1,0 +1,69 @@
+= Improve Country: Regulations
+:description:   Improve Country rules
+:author:        Damian Krawczyk
+:email:         <damian@damiankrawczyk.com>
+:revdate:       July 27, 2021
+:revnumber:     0.0.1
+:revremark:     Initial version
+//:version-label!:
+:toc:           left
+:toc-placement: left
+:toclevels:     3
+:doctype:       book
+:icons:         font
+:sectnums:
+:sectanchors:
+//:favicon:
+//:stylesheet: asciidoc-style-dakr.css
+:stylesdir: stylesheets
+:imagesdir: images
+:source-highlighter: pygments
+:y:             &#10004;
+:n:             &#10006;
+:p:             ~
+:pdf-theme: asciidoc-style-dakr.yml
+:pdf-themesdir: {docdir}
+
+== Introduction
+
+_Improve Country: Regulations_ have been prepared to organize cooperation between parties submitting the _Idea/-s_, later called _Ideators_, parties implementing the _Idea_, later called _Implementers_, and between both _Ideators_ and _Implementers_.
+
+[NOTE]
+====
+_Improve Country: Regulations_ in Polish can be found https://github.com/improvecountry/documents/blob/main/regulations/pl/improvecountry-regulamin.adoc[here].
+
+====
+
+== General
+
+1. *_Ideator_* - the party submitting the _Idea_, e.g. individual, company.
+2. *_Implementer_* - the party implementing the _Idea_, e.g. individual, company.
+3. *_Idea_* - the _Idea_ for improvement sent by _Ideator_.
+4. *_List of Ideators_* - list of _Ideators_ prepared by _Implementer_.
+5. *_List of Ideas_* - list of _Ideas_ submitted by _Ideators_.
+
+
+== Ideator
+
+1. _Ideator_ gives right to use the submitted _Idea_ to _Implementer_.
+2. _Ideator_ resigns from claiming the right to receiving payment from _Implementer_.
+3. _Ideator_ agrees or disagrees to use his GitHub username and link to GitHub profile, name and surname (if given) on the _List of Ideators_.
+
+== Implementer
+
+1. _Implementer_ undertakes to create _List of Ideators_.
+2. _Implementer_ undertakes to put _Ideator/-s_ GitHub username and link to GitHub profile, name and surname (if given) on the _List of Ideators_.
+3. _Implementer_ undertakes to point the exact source of the _Idea_ (link to _GitHub Issue/-s_).
+
+== List of Ideators
+
+1. _List of Ideators_ is being prepared and maintained by _Implementer_ if the latter decides to implement the _Idea_.
+2. _List of Ideators_ shall contain _Ideator/-s_ GitHub username and link to GitHub profile, name and surname (if given).
+
+== List of Ideas
+
+1. _List of Ideas_ consists of _Ideas_ submitted by _Ideators_.
+2. _Ideas_ or _comments to Ideas_ containing vocabulary considered to be vulgar, insulting or hate speach will be removed and users sending them will be blocked.
+3. Submitted _Ideas_ should not focus on the leading party or politics in particular country.
+4. _Ideas_ should be formed in a way which will let them to be continued if the leading party in particular country will change in the future to make it possible to improve it.
+5. _Ideas_ are suggested to be formed from global and holistic perspective as much as possible.
