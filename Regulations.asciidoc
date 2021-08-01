@@ -47,7 +47,7 @@ _Improve Country: Regulations_ in Polish can be found https://github.com/improve
 
 1. _Ideator_ gives right to use the submitted _Idea_ to _Implementer_.
 2. _Ideator_ resigns from claiming the right to receiving payment from _Implementer_.
-3. _Ideator_ agrees or disagrees to use his GitHub username and link to GitHub profile, name and surname (if given) on the _List of Ideators_.
+3. _Ideator_ agrees or disagrees to list his GitHub username and link to GitHub profile, name and surname (if given) on the _List of Ideators_.
 
 == Implementer
 
@@ -64,6 +64,6 @@ _Improve Country: Regulations_ in Polish can be found https://github.com/improve
 
 1. _List of Ideas_ consists of _Ideas_ submitted by _Ideators_.
 2. _Ideas_ or _comments to Ideas_ containing vocabulary considered to be vulgar, insulting or hate speach will be removed and users sending them will be blocked.
-3. Submitted _Ideas_ should not focus on the leading party or politics in particular country.
-4. _Ideas_ should be formed in a way which will let them to be continued if the leading party in particular country will change in the future to make it possible to improve it.
+3. Submitted _Ideas_ should not focus on the ruling party or politics in particular country.
+4. _Ideas_ should be formed in a way which will let them to be continued if the ruling party in particular country will change in the future to make it possible to improve it.
 5. _Ideas_ are suggested to be formed from global and holistic perspective as much as possible.
