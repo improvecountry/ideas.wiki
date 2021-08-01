@@ -24,6 +24,9 @@
 :pdf-theme: asciidoc-style-dakr.yml
 :pdf-themesdir: {docdir}
 
+:tip-caption: 💡
+:note-caption: ℹ️
+
 == Introduction
 
 _Improve Country: Regulations_ have been prepared to organize cooperation between parties submitting the _Idea/-s_, later called _Ideators_, parties implementing the _Idea_, later called _Implementers_, and between both _Ideators_ and _Implementers_.
@@ -59,6 +62,15 @@ _Improve Country: Regulations_ in Polish can be found https://github.com/improve
 
 1. _List of Ideators_ is being prepared and maintained by _Implementer_ if the latter decides to implement the _Idea_.
 2. _List of Ideators_ shall contain _Ideator/-s_ GitHub username and link to GitHub profile, name and surname (if given).
+
+[TIP]
+====
+*This project is supported by https://github.com/improvecountry/ideas[Improve Country] initiative.*
+
+Special thanks to Ideators listed below:
+
+* https://github.com/improvecountry/ideas/issues[Idea #15] submitted by https://github.com/improvecountry/ideas/issues[<GitHub username>].
+====
 
 == List of Ideas
 
