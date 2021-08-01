@@ -8,7 +8,7 @@ How about managing problems, ideas and changes in a country the way we manage IT
 
 Instead of complaining that something is not working as it should be, or that a certain solution just does not exist, report the problem and propose an idea to solve it if in your opinion it’s important for the country. Vote and comment on ideas reported by others.
 
-Take this task seriously.  If you still don’t have a clear  constructive opinion to add, take a look at others' ideas, cast your vote and maybe get inspired.  Don't focus on politics, focus on the country.
+Take this task seriously.  If you still don’t have a clear constructive opinion to add, take a look at others' ideas, cast your vote and maybe get inspired.  Don't focus on politics, focus on the country.
 
 In the Issues section of particular country, you'll find a list of issues and ideas worth publicly discussing.
 
