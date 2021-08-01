@@ -36,7 +36,7 @@ _Improve Country: Regulamin_ w języku angielskim jest dostępny https://github.
 
 == Ogólne
 
-1. *_Pomysłodawcą_* - strona przesyłająca _Pomysł_, np. osoba, firma.
+1. *_Pomysłodawca_* - strona przesyłająca _Pomysł_, np. osoba, firma.
 2. *_Realizator_* - strona wdrażająca _Pomysł_, np. osoba, firma.
 3. *_Pomysł_* - _Pomysł_ na usprawnienie przesłany przez _Pomysłodawcę_.
 4. *_Lista Pomysłodawców_* - lista _Pomysłodawców_ przygotowana przez _Realizatora_.
