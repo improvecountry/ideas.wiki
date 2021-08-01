@@ -34,7 +34,7 @@ Podejdź do tego zadania z powagą. Jeżeli nadal nie masz do dodania konstrukty
 
 W sekcji Zagadnienia (en. Issues) znajdziesz listę problemów i pomysłów, które warto poddać publicznej dyskusji. 
 
-Jeżeli jest to możliwe dodawaj problemy, pomysły i komentarze w języku angielskim. Jeżeli jednak chcesz możesz zrobić to w języku danego kraju.
+Jeżeli jest to możliwe dodawaj problemy, pomysły i komentarze w języku angielskim. Jeżeli jednak chcesz możesz zrobić to w języku polskim.
 
 ### Regulamin
 
