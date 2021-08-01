@@ -25,6 +25,9 @@
 :pdf-theme: asciidoc-style-dakr.yml
 :pdf-themesdir: {docdir}
 
+:tip-caption: 💡
+:note-caption: ℹ️
+
 == Wstęp
 
 _Improve Country: Regulamin_ został przygotowany w celu zorganizowania współpracy pomiędzy stronami zgłaszającymi _Pomysł/-y_, zwanymi później _Pomysłodawcami_, stronami wdrażającymi _Pomysł/-y_, zwanymi później _Realizatorami_ oraz pomiędzy _Pomysłodawcami_ i _Realizatorami_.
@@ -58,6 +61,15 @@ _Improve Country: Regulamin_ w języku angielskim jest dostępny https://github.
 
 1. _Lista Pomysłodawców_ jest przygotowywana i utrzymywana przez _Realizatora_, jeśli ten zdecyduje się wdrożyć _Pomysł_.
 2. _Lista Pomysłodawców_ powinna zawierać nazwę użytkownika GitHub _Pomysłodawcy/-ów_ oraz link do profilu GitHub _Pomysłodawcy/-ów_, imię i nazwisko _Pomysłodawcy/-ów_ (jeśli zostały podane).
+
+[TIP]
+====
+*Ten projekt jest wspierany przez inicjatywę https://github.com/improvecountry/ideas[Improve Country].*
+
+Specjalne podziękowania należą się Pomysłodawcom wymienionym poniżej:
+
+* https://github.com/improvecountry/ideas/issues[Pomysł #15] przesłany przez https://github.com/improvecountry/ideas/issues[<nazwa użytkownika GitHub>].
+====
 
 == Lista pomysłów
 
