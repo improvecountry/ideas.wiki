@@ -30,7 +30,7 @@ _Improve Country: Regulations_ have been prepared to organize cooperation betwee
 
 [NOTE]
 ====
-_Improve Country: Regulations_ in Polish can be found https://github.com/improvecountry/documents/blob/main/regulations/pl/improvecountry-regulamin.adoc[here].
+_Improve Country: Regulations_ in Polish can be found https://github.com/improvecountry/ideas/wiki/regulamin/[here].
 
 ====
 
