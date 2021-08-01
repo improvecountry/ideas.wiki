@@ -64,5 +64,5 @@ _Improve Country: Regulamin_ w języku angielskim jest dostępny https://github.
 1. _Lista Pomysłów_ składa się z _Pomysłów_ zgłoszonych przez _Pomysłodawców_.
 2. _Pomysły_ lub _komentarze do Pomysłów_ zawierające słownictwo uznane za wulgarne, obraźliwe lub szerzące nienawiść zostaną usunięte, a użytkownicy je wysyłający zostaną zablokowani.
 3. Zgłaszane _Pomysły_ nie powinny skupiać się na rządzącej partii lub polityce w danym kraju.
-4. _Pomysły_ powinny być sformułowane w taki sposób, aby mogły być one kontynuowane jeżeli w przyszłości w danym kraju zmieni się rządząca partia i umożliwić ich dalszy rozwój.
+4. _Pomysły_ powinny być sformułowane w taki sposób, aby mogły być one kontynuowane jeżeli w przyszłości w danym kraju zmieni się rządząca partia, aby umożliwić ich dalszy rozwój.
 5. Sugeruje się, aby _Pomysły_ były formułowane z perspektywy globalnej i holistycznej tak bardzo, jak to możliwe.
