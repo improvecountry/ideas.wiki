@@ -1,4 +1,4 @@
-Welcome to the **Ideas to Improve Country!** wiki!
+Welcome to the **Ideas to Improve Country** wiki!
 
 If you speak English:
 - [**Introduction**](https://github.com/improvecountry/ideas/wiki/Introduction#introduction) - read Introduction to *Improve Country*.
