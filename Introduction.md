@@ -14,6 +14,10 @@ In the Issues section of particular country, you'll find a list of issues and id
 
 If possible, add problems, ideas and comments in English.  However, if you want, you can do it in the language of your  country.
 
+### Regulations
+
+[**Regulations**](https://github.com/improvecountry/ideas/wiki/regulations) - go to Wiki, read and follow Regulations of *Improve Country*. 
+
 ### Issues
 
 Go to [Issues](https://github.com/improvecountry/ideas/issues) to add new problem and solution proposal, comment or vote for previously reported ideas.
@@ -32,6 +36,10 @@ W sekcji Issues dla danego kraju znajdziesz listę problemów i pomysłów, któ
 
 Jeżeli jest to możliwe dodawaj problemy, pomysły i komentarze w języku angielskim. Jeżeli jednak chcesz możesz zrobić to w języku danego kraju.
 
-### Zgłoszenia (en. Issues)
+### Regulamin
+
+[**Regulamin**](https://github.com/improvecountry/ideas/wiki/regulamin) - przejdź do Wiki, przeczytaj i przestrzegaj Regulamin *Improve Country*. 
+
+### Zagadnienia (en. Issues)
 
 Przejdź do zakładki [Issues](https://github.com/improvecountry/ideas/issues), aby dodać nowy problem i propozycję jego rozwiązania, komentarz lub aby oddać swój głos na wcześniej zgłoszone pomysły.
