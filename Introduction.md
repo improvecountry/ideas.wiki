@@ -10,7 +10,7 @@ Instead of complaining that something is not working as it should be, or that a 
 
 Take this task seriously.  If you still don’t have a clear constructive opinion to add, take a look at others' ideas, cast your vote and maybe get inspired.  Don't focus on politics, focus on the country.
 
-In the Issues section of particular country, you'll find a list of issues and ideas worth publicly discussing.
+In the Issues section you'll find a list of issues and ideas worth publicly discussing.
 
 If possible, add problems, ideas and comments in English.  However, if you want, you can do it in the language of your  country.
 
@@ -32,7 +32,7 @@ Zamiast narzekać na to, że coś nie działa tak jak powinno, lub że jakieś r
 
 Podejdź do tego zadania z powagą. Jeżeli nadal nie masz do dodania konstruktywnej opinii to zerknij na pomysły innych a może znajdziesz inspirację. Nie skupiaj się na polityce, skup się na kraju.
 
-W sekcji Issues dla danego kraju znajdziesz listę problemów i pomysłów, które warto poddać publicznej dyskusji. 
+W sekcji Zagadnienia (en. Issues) znajdziesz listę problemów i pomysłów, które warto poddać publicznej dyskusji. 
 
 Jeżeli jest to możliwe dodawaj problemy, pomysły i komentarze w języku angielskim. Jeżeli jednak chcesz możesz zrobić to w języku danego kraju.
 
