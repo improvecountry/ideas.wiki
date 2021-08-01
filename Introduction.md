@@ -20,7 +20,7 @@ If possible, add problems, ideas and comments in English.  However, if you want
 
 ### Issues
 
-Go to [Issues](https://github.com/improvecountry/ideas/issues) to add new problem and solution proposal, comment or vote for previously reported ideas.
+[**Issues**](https://github.com/improvecountry/ideas/issues) - go to the Issues to submit a new problem and solution or to vote and comment on ideas submitted by others.
 
 ## Polish
 
@@ -40,6 +40,6 @@ Jeżeli jest to możliwe dodawaj problemy, pomysły i komentarze w języku angie
 
 [**Regulamin**](https://github.com/improvecountry/ideas/wiki/regulamin) - przejdź do Wiki, przeczytaj i przestrzegaj Regulamin *Improve Country*. 
 
-### Zagadnienia (en. Issues)
+### Zagadnienia
 
-Przejdź do zakładki [Issues](https://github.com/improvecountry/ideas/issues), aby dodać nowy problem i propozycję jego rozwiązania, komentarz lub aby oddać swój głos na wcześniej zgłoszone pomysły.
+[**Zagadnienia**](https://github.com/improvecountry/ideas/issues) - przejdź do Zagadnień (en. Issues), aby przesłać nowy problem i pomysł na jego rozwiązanie lub aby głosować i komentować pomysły przesłane przez innych. 
