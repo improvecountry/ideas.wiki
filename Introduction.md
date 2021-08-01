@@ -16,7 +16,7 @@ If possible, add problems, ideas and comments in English.  However, if you want
 
 ### Regulations
 
-[**Regulations**](https://github.com/improvecountry/ideas/wiki/regulations) - go to Wiki, read and follow Regulations of *Improve Country*. 
+[**Regulations**](https://github.com/improvecountry/ideas/wiki/regulations) - read and follow Regulations of *Improve Country*. 
 
 ### Issues
 
@@ -38,7 +38,7 @@ Jeżeli jest to możliwe dodawaj problemy, pomysły i komentarze w języku angie
 
 ### Regulamin
 
-[**Regulamin**](https://github.com/improvecountry/ideas/wiki/regulamin) - przejdź do Wiki, przeczytaj i przestrzegaj Regulamin *Improve Country*. 
+[**Regulamin**](https://github.com/improvecountry/ideas/wiki/regulamin) - przeczytaj i przestrzegaj Regulamin *Improve Country*. 
 
 ### Zagadnienia
 
